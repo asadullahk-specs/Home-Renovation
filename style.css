@@ -1,0 +1,891 @@
+* {
+    margin: 10 10px;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+
+    --white: #ffffff;
+    --black: #000000;
+
+    --bgLight: #f6f3ef;
+    --bgDark: #2b1f1a;
+
+    --txtLight: #ffffff;
+    --txtDark: #2a1d18;
+
+    --brandPrimary: #6b3e2e;
+    --brandSecondary: #8f5a44;
+    --brandAccent: #c2a27a;
+
+    --muted: #d6cfc7;
+
+    --font1: "Poppins", sans-serif;
+    --font2: "Inter", sans-serif;
+}
+
+body {
+    background-color: var(--muted);
+}
+
+#navbar {
+    background-color: var(--white);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    padding: 5px 30px;
+    justify-content: space-between;
+}
+
+.logo {
+    margin-top: 5px;
+    width: 190px;
+    flex-wrap: wrap;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.logo h2 {
+    margin-top: -27px;
+    display: flex;
+    align-items: center;
+    font-family: var(--font1);
+    font-size: 35px;
+    color: var(--brandPrimary);
+}
+
+.logo h4 {
+    margin-top: -10px;
+    font-family: var(--font1);
+    font-size: 35px;
+    color: var(--brandAccent);
+}
+
+.logo p {
+    font-family: var(--font1);
+    font-size: 20px;
+    margin-top: -50px;
+    color: var(--txtDark);
+}
+
+.navLinks {
+    display: flex;
+    gap: 35px;
+}
+
+.navLinks a {
+    text-decoration: none;
+    color: var(--txtDark);
+    font-family: var(--font2);
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.navLinks a:hover{
+    text-decoration: underline;
+}
+
+.navBtn button {
+    padding: 10px 15px;
+    background-color: var(--brandPrimary);
+    border: 2px solid var(--bgDark);
+    color: var(--txtLight);
+    border-radius: 5px;
+    font-family: var(--font2);
+    font-weight: 800;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.navBtn button:hover {
+    color: var(--brandPrimary);
+    background-color: var(--txtLight);
+}
+
+#heroSection {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url(media/homeBg.jpg) no-repeat;
+    background-size: cover;
+    background-position: 0 -700px;
+    margin-top: 10px;
+    border-radius: 10px 10px 0 0;
+    height: 725px;
+    display: flex;
+    flex-direction: column;
+}
+
+.hTop {
+    margin: 100px 70px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 700px;
+}
+
+.hTop h1 {
+    font-family: var(--font1);
+    font-size: 55px;
+    color: var(--txtLight);
+}
+
+.hBottom {
+    display: flex;
+    margin: 0 70px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hbLeft {
+    width: 180px;
+}
+
+.hblTop p {
+    font-size: 25px;
+}
+
+.hblBottom p {
+    margin-top: -20px;
+    margin-left: 5px;
+    font-size: 17px;
+    color: var(--txtLight);
+    font-family: var(--font2);
+}
+
+.hbRight {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    width: 750px;
+    gap: 10px;
+}
+
+.hbrTop {
+    display: flex;
+}
+
+.hbrTop p {
+    font-size: 17px;
+    color: var(--txtLight);
+    font-family: var(--font2);
+    text-align: right;
+}
+
+.hbrbBtns {
+    align-items: center;
+    display: flex;
+    gap: 10px;
+}
+
+.hbrbBtn1 {
+    background-color: var(--bgLight);
+    color: var(--txtDark);
+    border: 1px solid var(--bgDark);
+    font-size: 17px;
+    border-radius: 15px;
+    width: 180px;
+    padding: 20px 30px;
+    cursor: pointer;
+    font-family: var(--font1);
+}
+
+.hbrbBtn2 {
+    font-size: 17px;
+    color: var(--txtLight);
+    border: 1px solid var(--bgLight);
+    background: transparent;
+    height: fit-content;
+    border-radius: 15px;
+    padding: 20px;
+    cursor: pointer;
+    font-family: var(--font1);
+}
+
+.hbrbBtn1:hover {
+    background-color: var(--txtDark);
+    color: var(--bgLight);
+}
+
+.hbrbBtn2:hover {
+    border: 1px solid var(--bgDark);
+    background-color: var(--bgLight);
+    color: var(--txtDark);
+}
+
+#aboutSection {
+    background: var(--bgLight);
+    border-radius: 0 0 10px 10px;
+    height: 650px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 70px;
+}
+
+.aLeft {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+}
+
+.alTop h1 {
+    font-size: 60px;
+    color: var(--txtDark);
+    font-family: var(--font1);
+}
+
+.alCenter p {
+    color: var(--black);
+    margin-top: -20px;
+    font-size: 20px;
+    font-family: var(--font2);
+}
+
+.alBottom button {
+    background-color: var(--brandPrimary);
+    border: 2px solid var(--bgDark);
+    color: var(--txtLight);
+    border-radius: 5px;
+    margin-top: 10px;
+    font-size: 18px;
+    font-family: var(--font2);
+    padding: 15px 20px;
+    cursor: pointer;
+}
+
+.alBottom button:hover {
+    color: var(--brandPrimary);
+    background-color: var(--txtLight);
+}
+
+.aRight {
+    width: 650px;
+    height: 700px;
+}
+
+.aRight img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+#generalSection {
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    align-items: center;
+    margin: 70px 70px 50px 70px;
+    justify-content: space-between;
+}
+
+.gItem {
+    border-radius: 10px;
+    background-color: var(--white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    padding: 15px;
+    height: 375px;
+}
+
+.iTop {
+    width: 150px;
+    height: 150px;
+}
+
+.iTop img {
+    width: 100%;
+    border-radius: 5px;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.iTop p {
+    text-align: center;
+    font-size: 50px;
+}
+
+.iCenter h2 {
+    color: var(--txtDark);
+    font-family: var(--font1);
+    font-size: 45px;
+}
+
+.iBottom p {
+    text-align: center;
+    margin-top: -10px;
+    font-family: var(--font2);
+    font-size: 17px;
+}
+
+#serviceSection {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url(media/serviceBg.jpg) no-repeat;
+    background-size: cover;
+    margin-top: -40px;
+    background-position: 0 -300px;
+    border-radius: 10px 10px 0 0;
+    height: 1100px;
+}
+
+.sTop {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 70px;
+}
+
+.stTop h2 {
+    font-family: var(--font1);
+    color: var(--txtLight);
+    font-size: 40px;
+}
+
+.stBottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: -35px;
+}
+
+.stbLeft p {
+    color: var(--txtLight);
+    font-family: var(--font2);
+    width: 630px;
+    font-size: 17px;
+}
+
+.stbRight button {
+    font-size: 17px;
+    color: var(--txtLight);
+    border: 1px solid var(--bgLight);
+    background: transparent;
+    height: fit-content;
+    border-radius: 7px;
+    padding: 12px 15px;
+    cursor: pointer;
+    font-family: var(--font1);
+}
+
+.stbRight button:hover {
+    border: 1px solid var(--bgDark);
+    background-color: var(--bgLight);
+    color: var(--txtDark);
+}
+
+.sCenter {
+    width: 1000px;
+    display: flex;
+    margin: 0 70px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.scCard {
+    background-color: var(--white);
+    border-radius: 15px;
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 270px;
+}
+
+.cardTop p {
+    font-size: 30px;
+}
+
+.cardBottom p {
+    color: var(--txtDark);
+    margin-top: -10px;
+    font-family: var(--font2);
+    font-size: 20px;
+}
+
+.sBottom {
+    display: flex;
+    justify-content: space-between;
+    margin: 50px 70px;
+}
+
+.sbLeft {
+    width: 600px;
+    height: 655px;
+}
+
+.sbLeft img {
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.sbRight {
+    margin-top: -27px;
+    width: 720px;
+    height: 600px;
+}
+
+.sbrTop {
+    display: flex;
+    flex-direction: column;
+}
+
+.sbrTop h3 {
+    font-family: var(--font1);
+    color: var(--txtLight);
+    font-size: 25px;
+}
+
+.sbrTop p {
+    font-family: var(--font2);
+    color: var(--txtLight);
+    margin-top: 0;
+    font-size: 17px;
+}
+
+.sbrCenter {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sbrCenter h5 {
+    margin-top: 15px;
+    font-family: var(--font1);
+    color: var(--txtLight);
+    font-size: 20px;
+}
+
+.sbrCenter p {
+    font-family: var(--font2);
+    color: var(--txtLight);
+    margin-top: -15px;
+    font-size: 17px;
+}
+
+.sbrBottom {
+    margin-top: 22px;
+}
+
+.sbrBottom button {
+    background: transparent;
+    color: var(--txtLight);
+    border: 1px solid var(--bgLight);
+    font-size: 18px;
+    border-radius: 5px;
+    width: 180px;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-family: var(--font1);
+}
+
+.sbrBottom button:hover {
+    border: 1px solid var(--bgDark);
+    background-color: var(--bgLight);
+    color: var(--txtDark);
+}
+
+#counterSection {
+    background: var(--bgLight);
+    border-radius: 0 0 10px 10px;
+    height: 950px;
+    display: flex;
+    padding: 0 70px 35px 70px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cLeft {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 660px;
+}
+
+.clTop h3 {
+    margin-top: -5px;
+    font-family: var(--font1);
+    color: var(--txtDark);
+    font-size: 38px;
+    width: 650px;
+}
+
+.clTop p {
+    width: 620px;
+    margin-top: -25px;
+    font-family: var(--font2);
+    color: var(--black);
+    font-size: 16px;
+}
+
+.clCenter {
+    display: flex;
+    flex-direction: column;
+    padding-left: 25px;
+}
+
+.clcBox {
+    display: flex;
+    flex-direction: column;
+}
+
+.clcBox h1 {
+    font-family: var(--font1);
+    color: var(--txtDark);
+    font-size: 19px;
+}
+
+.clcBox p {
+    width: 620px;
+    margin-top: -5px;
+    font-family: var(--font2);
+    color: var(--black);
+    font-size: 15px;
+}
+
+.clBottom {
+    margin-top: 15px;
+}
+
+.clBottom button {
+    font-size: 17px;
+    background-color: var(--brandPrimary);
+    border: 2px solid var(--bgDark);
+    color: var(--txtLight);
+    height: fit-content;
+    border-radius: 7px;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-family: var(--font1);
+}
+
+.clBottom button:hover {
+    color: var(--brandPrimary);
+    background-color: var(--txtLight);
+}
+
+.cRight {
+    width: 650px;
+    height: 810px;
+}
+
+.cRight img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+#chooseSection {
+    height: 900px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sectionHeading {
+    font-family: var(--font1);
+    color: var(--txtDark);
+    font-size: 43px;
+    margin-top: -100px;
+}
+
+.sectionText {
+    font-family: var(--font2);
+    color: var(--black);
+    font-size: 16px;
+    margin-top: -15px;
+    width: 880px;
+    text-align: center;
+}
+
+.chCards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin: 0 70px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 5px;
+    width: 350px;
+    padding: 5px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.chcIcon {
+    font-size: 50px;
+}
+
+.chcHeading {
+    font-family: var(--font1);
+    color: var(--txtDark);
+    font-size: 25px;
+    margin-top: -20px;
+}
+
+.chcText {
+    font-family: var(--font2);
+    color: var(--black);
+    font-size: 15px;
+    text-align: center;
+    margin-top: 0;
+}
+
+#generalSection2 {
+    height: 700px;
+    display: flex;
+    background-color: white;
+    flex-direction: column;
+    margin: -125px 0 40px 0;
+    padding: 0 70px;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url(media/general2Bg1.jpg) no-repeat;
+    background-size: cover;
+    background-position: 0 -200px;
+    border-radius: 10px 10px 0 0;
+}
+
+.g2Top {
+    display: flex;
+    flex-direction: column;
+}
+
+.g2tTop h2 {
+    font-family: var(--font1);
+    color: var(--txtLight);
+    font-size: 35px;
+}
+
+.g2tBottom p {
+    font-family: var(--font2);
+    color: var(--txtLight);
+    font-size: 16px;
+    margin-top: -15px;
+    width: 650px;
+}
+
+.g2Bottom {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: space-evenly;
+}
+
+.g2bCard {
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    width: 420px;
+    flex-direction: column;
+    background-color: var(--white);
+}
+
+.g2bCard p {
+    font-family: var(--font2);
+    color: var(--black);
+    font-size: 15px;
+}
+
+.g2bcItems {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.g2bciItem1 {
+    width: 80px;
+    height: 80px;
+}
+
+.g2bciItem1 img {
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.g2bciItem2 {
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.g2bciItem2 h4 {
+    font-family: var(--font1);
+    color: var(--txtDark);
+    font-size: 20px;
+    margin-top: 0;
+    margin-left: 3px;
+}
+
+.g2bciItem2 p {
+    margin: -20px 0 5px 3px;
+    font-family: var(--font2);
+    color: var(--txtDark);
+    font-size: 14px;
+}
+
+#contactSection {
+    height: 900px;
+    display: flex;
+    flex-direction: column;
+    margin: -40px 0 10px 0;
+    padding: 0 70px;
+    background: var(--bgLight);
+    border-radius: 0 0 10px 10px;
+}
+
+.coTop h1 {
+    font-family: var(--font1);
+    color: var(--txtDark);
+    font-size: 30px;
+    padding: 10px 0;
+}
+
+.coBottom {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 40px 0;
+    background-color: var(--white);
+}
+
+.cobLeft {
+    padding: 50px;
+    height: 680px;
+    background-color: var(--white);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.cobltext p {
+    font-family: var(--font1);
+    color: var(--txtDark);
+    font-size: 50px;
+    margin-top: 0;
+    width: 500px;
+}
+
+.coblItems {
+    display: flex;
+    flex-direction: column;
+}
+
+.cobliItem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cobliItem h4 {
+    background-color: var(--bgDark);
+    color: var(--txtLight);
+    transform: skew(-15deg);
+    padding: 10px 20px;
+    font-family: var(--font1);
+    font-size: 20px;
+}
+
+.cobliItem p {
+    background-color: var(--brandPrimary);
+    color: var(--txtLight);
+    padding: 10px 20px;
+    margin-left: -1px;
+    transform: skew(-15deg);
+    font-family: var(--font2);
+    font-size: 20px;
+}
+
+.cobRight {
+    background-color: var(--white);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cobRight form {
+    align-items: center;
+    padding: 0 50px 30px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 570px;
+
+}
+
+.cobRight input {
+    font-size: 20px;
+    padding: 10px 20px;
+    height: 80px;
+    width: 400px;
+    border-radius: 10px;
+
+    border: 1px solid var(--muted);
+    background-color: var(--bgLight);
+    font-family: var(--font2);
+}
+
+.cobRight input:focus {
+    outline: none;
+    border: 1px solid var(--brandPrimary);
+    background-color: var(--white);
+}
+
+.cobRight input::placeholder {
+    font-size: 20px;
+    display: flex;
+
+}
+
+.cobRight button {
+    font-size: 17px;
+    border-radius: 5px;
+    padding: 10px 15px;
+    border: 2px solid var(--bgDark);
+    background-color: var(--brandPrimary);
+    color: var(--txtLight);
+    cursor: pointer;
+    font-family: var(--font1);
+}
+
+.cobRight button:hover {
+    background-color: var(--white);
+    color: var(--brandPrimary);
+}
+
+footer {
+    background-color: var(--white);
+    padding: 30px 5px 5px 5px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+footer p {
+    margin-top: -7px;
+    color: var(--txtDark);
+    font-family: var(--font2);
+    font-size: 15px;
+}
